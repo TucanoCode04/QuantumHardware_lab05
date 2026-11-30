@@ -4,6 +4,6 @@ vcom mux2to1_nbit.vhd
 vcom mux4to1_struct.vhd
 vcom mux4to1_behav.vhd
 vcom tb.vhd
-vsim -t 10ps work.tb_mux4to1 -voptargs=+acc
+vsim -t 10ps work.tb_mux_4to1 -voptargs=+acc
 add wave -radix hexadecimal *
-run 800ns
+run 330us
