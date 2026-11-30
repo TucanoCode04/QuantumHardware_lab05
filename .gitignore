@@ -12,3 +12,6 @@ build/
 work/
 transcript
 *.wlf
+
+# macOS Finder junk
+.DS_Store
