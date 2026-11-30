@@ -1,0 +1,14 @@
+# Personal study material / editor config (not part of the lab submission)
+learn_vhdl/
+vhdl_ls.toml
+
+# GHDL / simulation output
+build/
+*.cf
+*.o
+*.ghw
+*.vcd
+# ModelSim/Questa
+work/
+transcript
+*.wlf
