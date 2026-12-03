@@ -1,0 +1,49 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY hexa7seg IS
+PORT (S: IN STD_LOGIC_VECTOR(3 DOWNTO 0);
+seg : OUT STD_LOGIC_VECTOR(6 DOWNTO 0));
+END hexa7seg;
+
+ARCHITECTURE behaviour OF hexa7seg IS
+BEGIN
+PROCESS (S) IS
+BEGIN
+IF S = "0000" THEN
+seg <= "1000000";
+ELSIF S = "0001" THEN
+seg <= "1111001";
+ELSIF S = "0010" THEN
+seg <= "0100100";
+ELSIF S = "0011" THEN
+seg <= "0110000";
+ELSIF S = "0100" THEN
+seg <= "0011001";
+ELSIF S = "0101" THEN
+seg <= "0010010";
+ELSIF S = "0110" THEN
+seg <= "0000010";
+ELSIF S = "0111" THEN
+seg <= "1111000";
+ELSIF S = "1000" THEN
+seg <= "0000000";
+ELSIF S = "1001" THEN
+seg <= "0010000";
+ELSIF S = "1010" THEN
+seg <= "0001000";
+ELSIF S = "1011" THEN
+seg <= "0000011";
+ELSIF S = "1100" THEN
+seg <= "1000110";
+ELSIF S = "1101" THEN
+seg <= "0100001";
+ELSIF S = "1110" THEN
+seg <= "0000110";
+ELSIF S = "1111" THEN
+seg <= "0001110";
+ELSE
+seg <= "1111111";
+END IF;
+END PROCESS;
+END behaviour;
